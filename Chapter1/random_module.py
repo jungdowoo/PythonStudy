@@ -1,0 +1,2 @@
+MY_LOCATION = 'South Korea'
+MY_NATURAL_COUNTRY = 'USA'
